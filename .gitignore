@@ -41,3 +41,14 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Ignore virtual environment
+venv/
+python/venv/
+
+# Ignore database files
+*.db
+
+# Ignore Python cache
+__pycache__/
+*.pyc
